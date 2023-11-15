@@ -10,3 +10,4 @@
 - [PaperLsitPage](https://github.com/codeit-part2-team4/rolling/wiki/PaperListPage)
 - [CreatePaperPage](https://github.com/codeit-part2-team4/rolling/wiki/CreatePaperPage)
 - [MessageListPage](https://github.com/codeit-part2-team4/rolling/wiki/MessageListPage)
+- [CreateMessagePage](https://github.com/codeit-part2-team4/rolling/wiki/CreateMessagePage)
