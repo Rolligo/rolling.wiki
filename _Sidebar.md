@@ -7,7 +7,7 @@
 - [CardList, Card](https://github.com/codeit-part2-team4/rolling/wiki/CardList,-Card)
 ## 페이지
 - [MainPage](https://github.com/codeit-part2-team4/rolling/wiki/MainPage) : 메인 페이지
-- [PaperLsitPage](https://github.com/codeit-part2-team4/rolling/wiki/PaperListPage) : 롤링 페이퍼 목록 페이지
+- [PaperListPage](https://github.com/codeit-part2-team4/rolling/wiki/PaperListPage) : 롤링 페이퍼 목록 페이지
 - [CreatePaperPage](https://github.com/codeit-part2-team4/rolling/wiki/CreatePaperPage) : 롤링 페이퍼 생성 페이지
 - [MessageListPage](https://github.com/codeit-part2-team4/rolling/wiki/MessageListPage) : 롤링 페이퍼 페이지
 - [CreateMessagePage](https://github.com/codeit-part2-team4/rolling/wiki/CreateMessagePage) : 메시지 생성 페이지
