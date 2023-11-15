@@ -2,7 +2,7 @@
 
 ## 모바일
 
-![localhost_3000_(Mobile) (2)](https://github.com/codeit-part2-team4/rolling/assets/117700203/02a7515b-77f0-4af4-8187-0a99d5c5a5c5)
+![localhost_3000_list](https://github.com/codeit-part2-team4/rolling/assets/117700203/54e53d71-1c05-4611-b5d9-28174f4df772)
 
 ## 태블릿
 
