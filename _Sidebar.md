@@ -6,4 +6,5 @@
 - [Dropdown](https://github.com/codeit-part2-team4/rolling/wiki/Dropdown)
 - [CardList, Card](https://github.com/codeit-part2-team4/rolling/wiki/CardList,-Card)
 ## 페이지
+- [MainPage](https://github.com/codeit-part2-team4/rolling/wiki/MainPage)
 - [MessageListPage](https://github.com/codeit-part2-team4/rolling/wiki/MessageListPage)
